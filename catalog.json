@@ -1,0 +1,39 @@
+{
+  "schema": "agent-pbx.plugin-catalog/v1",
+  "entries": [
+    {
+      "id": "agent-pbx.apbx",
+      "name": "APBX",
+      "description": "Coordinate reviewed work and acceptance with an owner-local seat.",
+      "host": ">=2.9.0,<3",
+      "source": {
+        "url": "https://github.com/m4xx3d0ut/agent-pbx-plugin-apbx.git",
+        "tag": "v0.1.2",
+        "commit": "8a2f1f7e9bbdb074c4b304e48eb5bfb849949b97"
+      },
+      "wheel": {
+        "file": "dist/agent_pbx_plugin_apbx-0.1.2-py3-none-any.whl",
+        "sha256": "97cdef85f0e45cb3d02cbf12f8f056747ca7c34fe3d4dde71c13ae007e0b5a9c",
+        "executor": "c1138c0e22a0f5c712a2547ed91ad9ffba8b22fa3baddbc9c9e8aa6b78d45c68",
+        "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    {
+      "id": "agent-pbx.cron-scheduler",
+      "name": "KRONOS",
+      "description": "Propose schedules and inspect reviewed runs and handoffs.",
+      "host": ">=2.9.0,<3",
+      "source": {
+        "url": "https://github.com/m4xx3d0ut/agent-pbx-plugin-kronos.git",
+        "tag": "v0.2.0",
+        "commit": "6a9eebe276e3698a06dee6b38625f21a0034be71"
+      },
+      "wheel": {
+        "file": "dist/agent_pbx_cron_scheduler-0.2.0-py3-none-any.whl",
+        "sha256": "cbfbd2bfad18ef9d0461e8d297c3c3850992f02b5ae1f2c9f5264b0059253d05",
+        "executor": "c1138c0e22a0f5c712a2547ed91ad9ffba8b22fa3baddbc9c9e8aa6b78d45c68",
+        "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    }
+  ]
+}
